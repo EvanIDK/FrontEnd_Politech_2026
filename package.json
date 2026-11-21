@@ -1,0 +1,25 @@
+{
+  "name": "presentation-maker",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "",
+  "homepage": "https://github.com/EvanIDK/Politech_Front_End_2026#readme",
+  "bugs": {
+    "url": "https://github.com/EvanIDK/Politech_Front_End_2026/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/EvanIDK/Politech_Front_End_2026.git"
+  },
+  "license": "ISC",
+  "author": "Evan_IDK",
+  "main": "index.js",
+  "scripts": {
+    "test": "vitest"
+  },
+  "devDependencies": {
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.0"
+  }
+}
