@@ -1,0 +1,6 @@
+.object {
+  position: absolute;
+  overflow: hidden;
+  white-space: pre-wrap;
+  object-fit: contain;
+}

@@ -1,0 +1,37 @@
+.list {
+  margin: 0;
+  padding: 14px;
+  list-style: none;
+}
+
+.list li {
+  padding: 8px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+}
+
+.list button {
+  width: 100%;
+  padding: 6px 0 0;
+  border: none;
+  background: transparent;
+}
+
+.list li:hover {
+  background: #f1f4f8;
+}
+
+.list .active {
+  background: #e1edff;
+  outline: 2px solid #3269b0;
+}
+
+.active button {
+  color: #21589d;
+  font-weight: bold;
+}
+
+.thumbnail {
+  cursor: pointer;
+  border: 1px solid #ccd4df;
+}

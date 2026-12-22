@@ -1,0 +1,25 @@
+.panel {
+  display: grid;
+  align-content: start;
+  gap: 14px;
+  padding: 24px 18px;
+  border-left: 1px solid #ccd4df;
+  background: white;
+}
+
+.panel h2 {
+  padding-bottom: 12px;
+  border-bottom: 1px solid #dce2ea;
+}
+
+.panel form {
+  display: grid;
+  gap: 10px;
+  padding-top: 18px;
+  border-top: 1px solid #dce2ea;
+}
+
+.panel button {
+  color: #245da5;
+  border-color: #9bb6dc;
+}

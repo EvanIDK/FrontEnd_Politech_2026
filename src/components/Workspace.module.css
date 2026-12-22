@@ -1,0 +1,17 @@
+.workspace {
+  display: grid;
+  grid-template-columns: 1fr 248px;
+}
+
+.workspace > section:first-child {
+  padding: 24px;
+}
+
+.workspace h2 {
+  margin: 0 0 16px;
+  font-size: 19px;
+}
+
+.workspace > section:first-child > div {
+  box-shadow: 0 2px 8px #c5ccd5;
+}

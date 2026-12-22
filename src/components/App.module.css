@@ -1,0 +1,24 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  font-size: 15px;
+  color: #26364a;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: #e8edf3;
+}
+
+.main {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 200px 1fr;
+}
+
+.main nav {
+  background: white;
+  border-right: 1px solid #ccd4df;
+}
